@@ -16,6 +16,7 @@ parts:
     - file: overview/definitions
     - file: overview/what-we-catalogue
     - file: overview/fair
+    - file: overview/licenses
   - caption: Search
     chapters:
     - file: search/searching

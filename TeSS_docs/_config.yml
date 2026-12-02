@@ -7,7 +7,7 @@
 # Book settings
 title                       : TeSS Platform Documentation  # The title of the book. Will be placed in the left navbar.
 author                      : Phil Reed, Munazah Andrabi, Finn Bacall, Kenneth Rioja, Martin Voigt, Valentin Ryckert, Oliver Knodel, Carole Goble (OSCARS mTeSS-X project)
-copyright                   : "2025-2026"  # Copyright year to be placed in the footer
+copyright                   : "2025-2026 (see Licenses page for details)"  # Copyright year to be placed in the footer
 logo                        : images/logo.svg  # A path to the book logo
 
 # Force re-execution of notebooks on each build.
